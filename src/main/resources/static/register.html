@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111827">
+  <title>Create account · Notebox</title>
+  <link rel="stylesheet" href="/css/styles.css">
+  <script src="/js/common.js" defer></script>
+  <script src="/js/auth.js" defer></script>
+</head>
+<body class="auth-page">
+  <main class="auth-shell">
+    <a class="brand" href="/login.html" aria-label="Notebox home"><span class="brand-mark">N</span><span>notebox</span></a>
+    <section class="auth-card">
+      <div class="eyebrow">START WITH A CLEAN PAGE</div>
+      <h1>Create your space.</h1>
+      <p class="muted">One account. Your notes. Yours only.</p>
+      <div id="notice" class="notice" role="status" aria-live="polite" hidden></div>
+      <form id="register-form" class="form-stack">
+        <label for="username">Username</label>
+        <input id="username" name="username" autocomplete="username" minlength="3" maxlength="30" required placeholder="3–30 characters">
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" autocomplete="new-password" minlength="8" required placeholder="At least 8 characters">
+        <label for="confirm-password">Confirm password</label>
+        <input id="confirm-password" name="confirmPassword" type="password" autocomplete="new-password" minlength="8" required placeholder="Enter it again">
+        <button class="button button-primary button-wide" type="submit">Create account <span aria-hidden="true">→</span></button>
+      </form>
+      <p class="auth-switch">Already have an account? <a href="/login.html">Sign in</a></p>
+    </section>
+    <p class="auth-footnote">Your thoughts, kept in one place.</p>
+  </main>
+</body>
+</html>

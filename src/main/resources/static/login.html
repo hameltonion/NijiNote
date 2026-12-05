@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111827">
+  <title>Sign in · Notebox</title>
+  <link rel="stylesheet" href="/css/styles.css">
+  <script src="/js/common.js" defer></script>
+  <script src="/js/auth.js" defer></script>
+</head>
+<body class="auth-page">
+  <main class="auth-shell">
+    <a class="brand" href="/login.html" aria-label="Notebox home"><span class="brand-mark">N</span><span>notebox</span></a>
+    <section class="auth-card">
+      <div class="eyebrow">YOUR PRIVATE SPACE</div>
+      <h1>Welcome back.</h1>
+      <p class="muted">Sign in to pick up where you left off.</p>
+      <div id="notice" class="notice" role="status" aria-live="polite" hidden></div>
+      <form id="login-form" action="/login" method="post" class="form-stack">
+        <label for="username">Username</label>
+        <input id="username" name="username" autocomplete="username" minlength="3" maxlength="30" required placeholder="e.g. hamel_dev">
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" autocomplete="current-password" required placeholder="Enter your password">
+        <button class="button button-primary button-wide" type="submit">Sign in <span aria-hidden="true">→</span></button>
+      </form>
+      <p class="auth-switch">New to Notebox? <a href="/register.html">Create an account</a></p>
+    </section>
+    <p class="auth-footnote">A quieter place for your thoughts.</p>
+  </main>
+</body>
+</html>

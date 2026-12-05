@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f6f8">
+  <title>Your notes · Notebox</title>
+  <link rel="stylesheet" href="/css/styles.css">
+  <script src="/js/common.js" defer></script>
+  <script src="/js/dashboard.js" defer></script>
+</head>
+<body class="app-page">
+  <header class="topbar">
+    <a class="brand" href="/dashboard.html"><span class="brand-mark">N</span><span>notebox</span></a>
+    <div class="topbar-right">
+      <span class="private-label"><span class="status-dot"></span> Private workspace</span>
+      <form action="/logout" method="post" id="logout-form"><button class="button button-quiet" type="submit">Sign out</button></form>
+    </div>
+  </header>
+
+  <main class="dashboard-wrap">
+    <section class="welcome-row">
+      <div>
+        <div class="eyebrow">YOUR WORKSPACE</div>
+        <h1>Your notes<span class="heading-period">.</span></h1>
+        <p class="muted">A little room to think, plan, and remember.</p>
+      </div>
+      <div class="note-count"><strong id="note-count">0</strong><span>notes saved</span></div>
+    </section>
+
+    <div id="app-notice" class="notice" role="status" aria-live="polite" hidden></div>
+
+    <section class="workspace-grid">
+      <section class="editor-panel panel">
+        <div class="panel-heading">
+          <div>
+            <div class="eyebrow" id="editor-eyebrow">NEW NOTE</div>
+            <h2 id="editor-title">Put it into words.</h2>
+          </div>
+          <span class="panel-icon" aria-hidden="true">✎</span>
+        </div>
+        <form id="note-form" class="form-stack">
+          <input type="hidden" id="note-id">
+          <label for="note-title">Title</label>
+          <input id="note-title" name="title" maxlength="100" required placeholder="Give this note a title">
+          <div class="label-row"><label for="note-content">Your note</label><span id="char-count">0 / 5000</span></div>
+          <textarea id="note-content" name="content" maxlength="5000" rows="9" required placeholder="Start writing here..."></textarea>
+          <div class="editor-actions">
+            <button class="button button-primary" id="save-button" type="submit">Save note <span aria-hidden="true">→</span></button>
+            <button class="button button-quiet" id="cancel-edit" type="button" hidden>Cancel</button>
+          </div>
+        </form>
+        <p class="editor-hint">Only you can see the notes in this workspace.</p>
+      </section>
+
+      <section class="notes-panel">
+        <div class="notes-toolbar">
+          <div>
+            <div class="eyebrow">YOUR COLLECTION</div>
+            <h2>All notes</h2>
+          </div>
+          <label class="search-box"><span class="sr-only">Search notes</span><span aria-hidden="true">⌕</span><input id="search-notes" type="search" placeholder="Search notes..."></label>
+        </div>
+        <div id="notes-list" class="notes-list" aria-live="polite">
+          <div class="loading-state">Loading your notes…</div>
+        </div>
+      </section>
+    </section>
+    <footer class="dashboard-footer"><span>notebox</span><span>Keep what matters.</span></footer>
+  </main>
+</body>
+</html>
