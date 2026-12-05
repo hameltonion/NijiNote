@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Private Notes — Spring Boot + Spring Security Project
 
 ## Project brief
@@ -201,3 +202,6 @@ I will review your implementation against the requirements. I will distinguish b
 4. Current-user note ownership.
 5. Notes CRUD and validation.
 6. Error handling, CSRF integration, and tests.
+=======
+# NijiNote
+>>>>>>> d5f6177f91d3a9acd8c5a270b361eaa1df16628e
